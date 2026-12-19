@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" rx="18" fill="#1a2233"/>
+  <rect x="24" y="24" width="1152" height="252" rx="12" fill="none" stroke="#2e3d5c" stroke-width="2"/>
+  <text x="72" y="118" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="52" font-weight="700" fill="#f5f7fa">fizz-proof-post</text>
+  <text x="72" y="176" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" fill="#e8b64c">让 AI 写的干货帖拿证据说话</text>
+  <text x="72" y="228" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" fill="#8fa3c4">故事管代入 · proof 管可信 · 每个论点钉一颗证据钉子</text>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#1a2233" font-weight="600">
+    <rect x="820" y="96" width="150" height="40" rx="20" fill="#5db88a"/><text x="845" y="122">证句说话</text>
+    <rect x="984" y="96" width="150" height="40" rx="20" fill="#e8b64c"/><text x="995" y="122">前后对比</text>
+    <rect x="820" y="152" width="150" height="40" rx="20" fill="#6aa9e9"/><text x="832" y="178">数据口径</text>
+    <rect x="984" y="152" width="150" height="40" rx="20" fill="#e07b7b"/><text x="997" y="178">用户原话</text>
+  </g>
+</svg>
